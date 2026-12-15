@@ -564,3 +564,21 @@ footer a{
   .ep-listen { padding: 0.75rem; }
   .ep-pager { flex-direction: column; }
 }
+
+
+/* Transcript */
+.ep-direction {
+  font-style: italic;
+  color: var(--ep-muted);
+}
+.ep-direction-line {
+  margin: 0.5rem 0 1rem;
+  font-size: 0.9rem;
+}
+.ep-continued {
+  padding-left: 1rem;          /* same speaker, still talking */
+}
+.ep-transcript-body [lang="fr"] {
+  font-style: italic;
+}
+
