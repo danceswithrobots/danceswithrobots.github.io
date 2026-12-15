@@ -391,3 +391,176 @@ footer a{
         width: auto;
     }
 }
+
+/* New Individual episode pages */
+
+.ep-page {
+  --ep-max: 760px;           /* reading width */
+  --ep-accent: currentColor; /* swap for your brand color, e.g. #5b3cc4 */
+  --ep-muted: #666;
+  --ep-panel: #f6f5f3;       /* light grey box, like your Notion blocks */
+  --ep-radius: 12px;
+
+  max-width: var(--ep-max);
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+  line-height: 1.6;
+}
+
+/* Back link + episode label */
+.ep-back {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+.ep-back:hover { text-decoration: underline; }
+
+.ep-kicker {
+  margin: 0 0 0.25rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ep-muted);
+}
+
+.ep-title {
+  margin: 0 0 1.75rem;
+  font-size: clamp(1.6rem, 4vw, 2.3rem);
+  line-height: 1.2;
+}
+
+/* Spotify + Apple players */
+.ep-listen {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+  padding: 1rem;
+  background: var(--ep-panel);
+  border-radius: var(--ep-radius);
+}
+.ep-player iframe {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  border: 0;
+}
+
+/* Description */
+.ep-description p { margin: 0 0 1rem; }
+.ep-lede { font-size: 1.1rem; }
+.ep-support {
+  font-size: 0.95rem;
+  color: var(--ep-muted);
+}
+
+/* Section headings */
+.ep-page h2 {
+  margin: 2.75rem 0 1.25rem;
+  font-size: 1.35rem;
+}
+
+/* Guests */
+.ep-guest { margin-bottom: 1.75rem; }
+.ep-guest h3 {
+  margin: 0 0 0.35rem;
+  font-size: 1.1rem;
+}
+.ep-guest p { margin: 0 0 0.35rem; }
+.ep-guest-link {
+  font-size: 0.9rem;
+  color: var(--ep-muted);
+  word-break: break-word;
+}
+
+/* Photos + captions */
+.ep-figure {
+  margin: 2rem auto;
+  text-align: center;
+}
+.ep-figure img {
+  display: block;
+  width: 100%;
+  max-width: 580px;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 6px;
+}
+.ep-figure figcaption {
+  max-width: 580px;
+  margin: 0.6rem auto 0;
+  font-size: 0.88rem;
+  font-style: italic;
+  text-align: left;
+  color: var(--ep-muted);
+}
+
+.ep-archive-cta {
+  margin: 2rem 0;
+  font-weight: 600;
+}
+
+/* Transcript (collapsible) */
+.ep-transcript {
+  padding-top: 1.5rem;
+  border-top: 1px solid #ddd;
+}
+.ep-transcript h2 span { font-weight: 700; }
+.ep-transcript h2 { font-weight: 400; }
+
+.ep-transcript details {
+  background: var(--ep-panel);
+  border-radius: var(--ep-radius);
+  padding: 0.75rem 1.25rem;
+}
+.ep-transcript summary {
+  cursor: pointer;
+  font-weight: 600;
+  padding: 0.25rem 0;
+}
+.ep-transcript-body {
+  margin-top: 1rem;
+  max-height: 70vh;      /* long transcripts scroll inside the box */
+  overflow-y: auto;
+  padding-right: 0.5rem;
+}
+.ep-transcript-body p { margin: 0 0 1rem; }
+.ep-speaker { font-weight: 700; }
+.ep-time {
+  font-size: 0.8rem;
+  color: var(--ep-muted);
+  margin-right: 0.35rem;
+}
+
+/* Newsletter */
+.ep-subscribe {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #ddd;
+}
+.ep-button {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.6rem 1.2rem;
+  border: 2px solid var(--ep-accent);
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+}
+.ep-button:hover { opacity: 0.75; }
+
+/* Previous / next */
+.ep-pager {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 3rem;
+  font-size: 0.95rem;
+}
+
+/* Small screens */
+@media (max-width: 600px) {
+  .ep-page { padding: 1.25rem 1rem 3rem; }
+  .ep-listen { padding: 0.75rem; }
+  .ep-pager { flex-direction: column; }
+}
